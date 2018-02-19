@@ -1,5 +1,5 @@
 ### Installing Modules
-**Don't**. NMMES-cli manages and installs modules for you depending on the module listed by the `--modules` command line option.
+Always be sure to install compatible module versions by installing a module with the correct version. To do this first check the module version supported by NMMES-cli by running the `nmmes --version` command, then install a module with the specified version. For example if my NMMES-cli's module version was `0` and I wanted to install the he-audio module, I would run `npm install --global nmmes-module-he-audio@0`.
 
 
 ### Developing Modules
