@@ -1,0 +1,1 @@
+Profiles are a powerful feature. They allow someone to share their encoding setup with anyone else by simply posting a [gist](https://gist.github.com/). Profiles allow someone to define every command line setting that someone can use.
