@@ -10,5 +10,12 @@ Installing ffmpeg is a little more tricky for Windows users, visit the [ffmpeg w
 
 Now we can install NMMES-cli. Open a command prompt/terminal with admin/root permissions and run `npm install --global nmmes-cli`. If you didn't get any error messages then NMMES-cli has been installed successfully.
 
+We can run the `nmmes --version` command to ensure nmmes-cli is installed correctly.
+
+In order to run nmmes without any advanced options we will need to also install the default modules: [nmmes-module-normalize and nmmes-module-encoder](https://github.com/NMMES/nmmes-cli/blob/aee000aa575548eb899248d3baee91ac7bacfe70/src/options.js#L72). Run `npm install --global nmmes-module-normalize nmmes-module-normalize` to install both of these modules. You can find out more about these modules from their respective npm pages at [nmmes-module-normalize](https://www.npmjs.com/package/nmmes-module-normalize) and [nmmes-module-encoder](https://www.npmjs.com/package/nmmes-module-encoder)`.
+
 ### Chapter 2: Usage
-// TODO
+
+Lets say we have a video file that we want to convert located at `C:\Users\Adam\Desktop\new-video.mp4` (If you are using Linux I am assuming you can convert Window's directory structure to Linux's yourself). If we want to simply normalize and encode the video with NMMES-cli's default settings we can run `nmmes C:\Users\Adam\Desktop\new-video.mp4 -d C:\Users\Adam\Desktop\encoded-videos`. The `-d` option specifies the folder where encoded files should be placed. Once the encoder finishes you should have a new video located at `C:\Users\Adam\Desktop\encoded-videos\new-video.mkv`
+
+Next: [Learn about Modules](https://github.com/NMMES/nmmes-cli/wiki/Modules)
