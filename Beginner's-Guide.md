@@ -12,7 +12,7 @@ Now we can install NMMES-cli. Open a command prompt/terminal with admin/root per
 
 We can run the `nmmes --version` command to ensure nmmes-cli is installed correctly.
 
-In order to run nmmes without any advanced options we will need to also install the default modules: [nmmes-module-normalize and nmmes-module-encoder](https://github.com/NMMES/nmmes-cli/blob/aee000aa575548eb899248d3baee91ac7bacfe70/src/options.js#L72). Run `npm install --global nmmes-module-normalize nmmes-module-normalize` to install both of these modules. You can find out more about these modules from their respective npm pages at [nmmes-module-normalize](https://www.npmjs.com/package/nmmes-module-normalize) and [nmmes-module-encoder](https://www.npmjs.com/package/nmmes-module-encoder)`.
+In order to run nmmes without any advanced options we will need to also install the default modules: [nmmes-module-normalize and nmmes-module-encoder](https://github.com/NMMES/nmmes-cli/blob/aee000aa575548eb899248d3baee91ac7bacfe70/src/options.js#L72). Run `npm install --global nmmes-module-normalize nmmes-module-encoder` to install both of these modules. You can find out more about these modules from their respective npm pages at [nmmes-module-normalize](https://www.npmjs.com/package/nmmes-module-normalize) and [nmmes-module-encoder](https://www.npmjs.com/package/nmmes-module-encoder)`.
 
 ### Chapter 2: Usage
 
