@@ -6,5 +6,8 @@ Always be sure to install compatible module versions by installing a module with
 
 
 ### Developing Modules
-There are several things to keep in mind when developing modules. Here is a list of *gotchas* to keep in mind.
-* NMMES-cli only installs modules that match it's internal `Module.MODULE_VERSION` constant. The `Module.MODULE_VERSION` constant is incremented whenever a breaking change is incorporated to the module system. This means if you decide that you module has undergone a radical redesign and needs a major version bump... too bad :P. Bumping your major version to 2 when NMMES-cli's internal `Module.MODULE_VERSION` constant is 1 is going to prevent users from installing your module.
+Learning how to develop modules can be a difficult task to learn at first but once you get down the basics it's smooth sailing. Here are a list of modules to look at and learn from in order from simplest to most complex.
+* https://github.com/NMMES/nmmes-module-stats
+* https://github.com/NMMES/nmmes-module-he-audio/blob/master/main.js
+* https://github.com/NMMES/nmmes-module-normalize/blob/master/main.js
+* https://github.com/NMMES/nmmes-module-encoder - This module is an encoder module. This means the module performs very many specialized tasks such as consuming the map and creating an encoded media file.
